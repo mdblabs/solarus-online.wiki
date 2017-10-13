@@ -1,5 +1,5 @@
 ### Linking Errors 
-Quest Editor - Qt and Solarus libraries not found.
+[MAC] Quest Editor - Qt and Solarus libraries not found.
 
 `install_name_tool -change @rpath/QtWidgets.framework/Versions/5/QtWidgets /Volumes/Home/Qt/5.8/clang_64/lib/QtWidgets.framework/Versions/5/QtWidgets solarus-quest-editor`
 
