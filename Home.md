@@ -1,1 +1,1 @@
-Solarus Online Wiki. Project derived from Solarus Engine, trying to create a multiplayer version of the engine.
+Solarus Online Wiki. Project derived from Solarus Engine. Creating an open source multiplayer arpg.
