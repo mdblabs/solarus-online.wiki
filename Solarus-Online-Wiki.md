@@ -1,1 +1,0 @@
-Página de referencias para el proyecto Solarus Online, versión online multijugador del engine Solarus.
